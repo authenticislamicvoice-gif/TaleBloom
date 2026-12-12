@@ -1,0 +1,6 @@
+{
+  "appId": "com.talebloom.stories",
+  "appName": "TaleBloom",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
